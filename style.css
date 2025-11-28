@@ -1,0 +1,97 @@
+body {
+    background: #f5f5f5;
+}
+
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    background: #9247b4;
+    position: fixed;
+    left: -200px;
+    top: 0;
+    transition: .4s;
+    padding-top: 20px;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    color: rgb(255, 255, 255);
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.sidebar ul li:hover {
+    background: #6e4391;
+}
+
+.sidebar.active ~ main {
+    margin-left: 200px;
+    transition: .4s;
+}
+
+.toggle-btn {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 5000;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.form-control {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+#addBtn {
+    width: 100%;
+    padding: 6px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.table {
+    margin-top: 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.table thead th {
+    font-size: 14px;
+    padding: 4px;
+}
+
+.table tbody td {
+    padding: 4px;
+}
+
+table tbody tr:hover {
+    background-color: #eaf2ff;
+}
+
+main.container {
+    max-width: 1100px;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 180px;
+    }
+}
+
+
